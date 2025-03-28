@@ -2,7 +2,7 @@ Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: GT Simulator
 Bundle-SymbolicName: org.globaltester.simulator
-Bundle-Version: 3.10.2.qualifier
+Bundle-Version: 4.0.0.qualifier
 Bundle-Vendor: secunet Security Networks AG
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Export-Package: org.globaltester.simulator,
